@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tsagaan Sar</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: #201a20; color: #eee0c5; }
+    #app { display: flex; justify-content: center; align-items: flex-start; gap: 16px; padding: 18px; }
+    #game-column { width: min(688px, 100%); }
+    #stage { position: relative; width: 100%; aspect-ratio: 688 / 384; container-type: inline-size; outline: 4px solid #74513d; background: #201a20; box-shadow: 0 10px 30px #0008; }
+    #apartment-preview, #game-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+    #apartment-preview { z-index: 2; }
+    #game-canvas { visibility: hidden; outline: none; z-index: 2; }
+    #skyline-layer { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+    #skyline-layer > svg, #skyline-layer > img { display: block; width: 100%; height: 100%; }
+    #guest-request-layer { position: absolute; inset: 0; z-index: 11; pointer-events: none; }
+    .guest-request { position: absolute; display: grid; justify-items: center; gap: 1px; transform: translate(-50%, -100%); image-rendering: pixelated; }
+    .guest-request img { width: clamp(18px, 3.5cqw, 24px); height: clamp(18px, 3.5cqw, 24px); image-rendering: pixelated; }
+    .guest-request svg { width: clamp(28px, 5.2cqw, 36px); height: clamp(9px, 1.7cqw, 12px); image-rendering: pixelated; }
+    .guest-feedback { z-index: 1; }
+    .refill-timer { position: absolute; width: clamp(15px, 2.91cqw, 20px); height: clamp(15px, 2.91cqw, 20px); transform: translate(-50%, -100%); image-rendering: pixelated; }
+    .refill-timer svg { display: block; width: 100%; height: 100%; }
+    #game-overlay { position: absolute; inset: 0; z-index: 10; pointer-events: none; font-family: ui-monospace, monospace; color: #fff1d8; text-shadow: 1px 1px #1a1218; }
+    .overlay-card { position: absolute; padding: clamp(3px, .7cqw, 5px); border: 2px solid #c39668; background: #261c22e8; box-shadow: 2px 2px 0 #171016; }
+    #day-progress { top: 7px; left: 7px; font-size: clamp(8px, 1.6cqw, 11px); font-weight: 700; white-space: nowrap; }
+    #carry-panel { left: 7px; bottom: 7px; width: min(244px, 52%); }
+    #carry-mode { margin-bottom: 3px; font-size: clamp(8px, 1.5cqw, 10px); font-weight: 700; text-transform: uppercase; }
+    #carry-list { display: flex; gap: 3px; }
+    .slot { flex: 1; min-width: 0; height: clamp(27px, 5cqw, 34px); padding: 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; border: 1px solid #9b7960; background: #171519dc; font-size: clamp(7px, 1.2cqw, 9px); overflow: hidden; white-space: nowrap; }
+    .slot.empty { color: #b8a992; }
+    .slot img { width: clamp(14px, 2.6cqw, 18px); height: clamp(14px, 2.6cqw, 18px); image-rendering: pixelated; }
+    #toast { position: absolute; z-index: 11; left: 50%; bottom: clamp(45px, 8cqw, 56px); transform: translateX(-50%); max-width: 75%; padding: 7px 11px; background: #2e2529ee; border: 1px solid #d9aa65; color: #fff1d8; font-size: clamp(10px, 1.9cqw, 13px); text-align: center; pointer-events: none; opacity: 0; transition: opacity .15s; }
+    #toast.visible { opacity: 1; }
+    #controls { padding: 9px 2px; color: #cdbca8; font-size: 12px; }
+    #hud { width: 280px; min-width: 280px; max-height: 392px; overflow-y: auto; padding: 13px; border: 2px solid #74513d; background: #342a2d; box-shadow: 0 10px 30px #0006; }
+    h1 { margin: 0 0 4px; font-size: 20px; letter-spacing: .04em; color: #f3ddaa; }
+    h2 { margin: 13px 0 7px; font-size: 13px; color: #e9c486; text-transform: uppercase; letter-spacing: .07em; }
+    p { margin: 5px 0 9px; }
+    .small { font-size: 12px; color: #d0bda8; line-height: 1.35; }
+    #phase-line { font-size: 14px; font-weight: 700; }
+    #time-line { font-size: 12px; color: #d4bf9b; }
+    #task-list { min-height: 34px; display: grid; gap: 5px; }
+    .task { display: flex; align-items: center; gap: 7px; min-height: 34px; padding: 4px 5px; border: 1px solid #8d725b; background: #49383b; }
+    .task.urgent { border-color: #e8aa6c; background: #633d3b; }
+    .task.new { box-shadow: inset 3px 0 #f1cf84; }
+    .task img { width: 20px; height: 20px; image-rendering: pixelated; }
+    .task .text { flex: 1; font-size: 11px; line-height: 1.2; }
+    .task .timer { font-size: 11px; font-weight: 700; white-space: nowrap; }
+    #interaction { min-height: 34px; padding: 7px; border: 1px solid #8d725b; background: #2a2226; font-size: 12px; }
+    #ending-panel[hidden] { display: none; }
+    button { color: #231c1e; background: #dbb57c; border: 2px solid #704f3d; padding: 7px 9px; font: inherit; font-weight: 700; cursor: pointer; }
+    button:hover, button:focus-visible { background: #f0cf99; }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    #primary { width: 100%; margin-top: 8px; }
+    #pause, #sound-toggle { margin-top: 7px; background: #ad9c85; }
+    #sound-toggle { margin-left: 5px; }
+    #ending-panel { display: grid; gap: 5px; }
+    @media (max-width: 1010px) { #app { flex-direction: column; align-items: center; } #hud { width: min(688px, 100%); min-width: 0; max-height: none; } }
+  </style>
+</head>
+<body>
+  <main id="app">
+    <div id="game-column">
+      <div id="stage">
+        <img id="apartment-preview" src="./assets/backgrounds/apartment.svg" alt="Tsagaan Sar apartment" />
+        <canvas id="game-canvas" aria-label="Tsagaan Sar game" tabindex="0"></canvas>
+        <div id="skyline-layer" aria-hidden="true"><img src="./assets/backgrounds/skyline.svg" alt="" /></div>
+        <div id="guest-request-layer" aria-hidden="true"></div>
+        <div id="game-overlay" aria-label="Game resources">
+          <div id="day-progress" class="overlay-card" aria-live="polite">0/3 fulfilled · Missed 0</div>
+          <div id="carry-panel" class="overlay-card">
+            <div id="carry-mode">CARRYING</div>
+            <div id="carry-list" aria-live="polite"><div class="slot empty">Empty hand</div><div class="slot empty">Empty hand</div></div>
+          </div>
+        </div>
+        <div id="toast" aria-live="polite"></div>
+      </div>
+      <div id="controls">Move: WASD or arrows · Interact: E · Set aside last carried item: Q · Pause: P · Sound: M</div>
+    </div>
+    <aside id="hud" aria-label="Game status">
+      <h1>Tsagaan Sar</h1>
+      <p class="small">Fulfill 3, 5, then 8 service requests.</p>
+      <div id="phase-line"></div>
+      <div id="time-line"></div>
+      <h2>Requests</h2>
+      <div id="task-list"></div>
+      <h2>Nearby action</h2>
+      <div id="interaction">Start the day to see nearby actions.</div>
+      <div id="ending-panel" hidden></div>
+      <button id="primary" type="button">Start the day</button>
+      <button id="pause" type="button">Pause</button>
+      <button id="sound-toggle" type="button" aria-pressed="true" title="Toggle sound (M)">Sound: On</button>
+    </aside>
+  </main>
+  <script src="./vendor/kaboom.js"></script>
+  <script src="./assets/backgrounds/tsagaan-sar-apartment-data.js"></script>
+  <script src="./assets/backgrounds/tsagaan-sar-sprites-data.js"></script>
+  <script src="./audio.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>

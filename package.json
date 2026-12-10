@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": {
+    "build:bedroom": "python3 scripts/build_bedroom.py",
+    "build:guest-profiles": "python3 scripts/build_guest_profiles.py",
+    "build:backgrounds": "python3 scripts/build_backgrounds.py",
+    "build:assets": "python3 scripts/build_assets.py"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}

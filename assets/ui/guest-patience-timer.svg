@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="60" height="20" viewBox="0 0 24 8"
+     shape-rendering="crispEdges">
+  <title>Guest patience timer</title>
+
+  <!-- Dark outline -->
+  <path fill="#202733"
+    d="M2 0h20v1h2v6h-2v1H2V7H0V1h2z"/>
+
+  <!-- Empty track: matches the request bubble palette -->
+  <path fill="#344B63"
+    d="M2 1h20v1h1v4h-1v1H2V6H1V2h1z"/>
+
+  <!--
+    Full patience = width 20.
+    Update this rectangle's width and fill in the game.
+    Keep x="2" so the bar drains from right to left.
+  -->
+  <rect id="patience-fill"
+        x="2" y="2"
+        width="20" height="4"
+        fill="#8EAF91"/>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120" height="160" viewBox="0 0 48 64"
+     shape-rendering="crispEdges">
+  <title>Right-facing carrying arms — Mongolian household wife</title>
+
+  <!--
+    Transparent carrying-arm layers.
+
+    Far-hand item anchor:  (36, 31)
+    Near-hand item anchor: (38, 39)
+
+    Align each item's bottom-center to its hand anchor.
+
+    In-game drawing order:
+      Far arm and far item
+      Character body and head
+      Near arm and near item
+
+    Both groups are visible here for editing.
+    Export separately if your engine uses static SVG textures.
+  -->
+
+  <!-- Far arm: draw behind the character body -->
+  <g id="carry-far-arm">
+
+    <!-- Continuous shoulder, elbow, and raised forearm -->
+    <path fill="#30272b"
+      d="M25 27h6v3h1v6h2v-3h5v7h-3v2h-7v-2h-2v-5h-2z"/>
+
+    <!-- Muted teal sleeve -->
+    <path fill="#284743"
+      d="M27 29h3v3h1v6h4v-4h3v5h-3v1h-5v-2h-1v-4h-2z"/>
+
+    <!-- Sleeve light -->
+    <path fill="#365d59"
+      d="M28 30h2v7h-2zM31 38h4v1h-4z"/>
+
+    <!-- Gold cuff -->
+    <path fill="#957747"
+      d="M34 34h5v3h-5z"/>
+    <path fill="#b99558"
+      d="M35 34h3v1h-3z"/>
+
+    <!-- Palm-up hand -->
+    <path fill="#30272b"
+      d="M33 31h7v1h1v2h-1v1h-6v-1h-1z"/>
+    <path fill="#c99575"
+      d="M34 31h5v1h1v1h-1v1h-4v-1h-1z"/>
+    <path fill="#dfb184"
+      d="M35 31h4v1h-4z"/>
+    <path fill="#ad795b"
+      d="M35 33h4v1h-4z"/>
+  </g>
+
+  <!-- Near arm: draw in front of the character body -->
+  <g id="carry-near-arm">
+
+    <!-- Joined shoulder, upper arm, elbow, and forearm -->
+    <path fill="#30272b"
+      d="M21 28h6v2h2v6h-1v7h5v-2h7v6h-4v2H25v-2h-3v-4h-1v-6h-1v-6h1z"/>
+
+    <!-- Teal fabric -->
+    <path fill="#365d59"
+      d="M22 29h4v2h2v5h-1v8h7v-2h5v4h-4v1h-9v-2h-3v-3h-1v-6h-1v-4h1z"/>
+
+    <!-- Shoulder and sleeve highlights -->
+    <path fill="#52766b"
+      d="M23 30h3v4h-1v8h-2zM26 44h8v1h-8z"/>
+
+    <!-- Elbow and forearm underside -->
+    <path fill="#284743"
+      d="M24 43h2v3h-2zM27 46h8v1h-8z"/>
+
+    <!-- Gold cuff at raised wrist -->
+    <path fill="#b99558"
+      d="M35 42h5v4h-5z"/>
+    <path fill="#d3b677"
+      d="M36 42h3v1h-3z"/>
+
+    <!-- Palm-up hand -->
+    <path fill="#30272b"
+      d="M35 39h7v1h1v2h-1v1h-6v-1h-1z"/>
+    <path fill="#dfb184"
+      d="M36 39h5v1h1v1h-1v1h-4v-1h-1z"/>
+    <path fill="#efc79a"
+      d="M37 39h4v1h-4z"/>
+    <path fill="#bd8865"
+      d="M37 41h4v1h-4z"/>
+  </g>
+</svg>

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120" height="160" viewBox="0 0 48 64"
+     shape-rendering="crispEdges">
+  <title>Mongolian household wife — standing facing right</title>
+
+  <!-- Far boot -->
+  <path fill="#30272b"
+    d="M18 51h6v7h4v5H18z"/>
+  <path fill="#59453d"
+    d="M21 59h6v2h-6z"/>
+
+  <!-- Near boot: extended foot without extra black tip -->
+  <path fill="#30272b"
+    d="M22 51h7v7h4v5H22z"/>
+  <path fill="#755947"
+    d="M25 59h7v2h-7z"/>
+  <path fill="#a07b50"
+    d="M24 56h4v1h-4z"/>
+
+  <!-- Far arm, behind torso -->
+  <g id="far-arm">
+    <path fill="#30272b"
+      d="M25 27h6v4h3v11h-1v6h-5v-6h-3z"/>
+    <path fill="#284743"
+      d="M27 29h3v4h2v9h-5z"/>
+    <path fill="#957747"
+      d="M28 41h5v3h-5z"/>
+    <path fill="#bd8865"
+      d="M28 44h5v4h-5z"/>
+  </g>
+
+  <!-- Neck -->
+  <path fill="#30272b"
+    d="M22 20h9v9h-9z"/>
+  <path fill="#bd8865"
+    d="M24 21h6v8h-6z"/>
+  <path fill="#dfb184"
+    d="M27 22h3v5h-3z"/>
+
+  <!-- Deel body -->
+  <g id="body">
+    <path fill="#30272b"
+      d="M21 25h8v2h3v7h-1v10h2v8h1v6H15v-7h1V36h1v-7h4z"/>
+    <path fill="#365d59"
+      d="M21 27h7v2h2v6h-1v9h2v8h1v4H17v-5h1V36h1v-6h2z"/>
+
+    <!-- Fabric shading -->
+    <path fill="#52766b"
+      d="M22 29h4v13h-4zM21 47h4v7h-4z"/>
+    <path fill="#284743"
+      d="M18 35h3v8h-3zM18 47h3v9h-3zM28 47h2v9h-2z"/>
+
+    <!-- Collar and side closure -->
+    <path fill="#b99558"
+      d="M23 25h6v3h2v3h-2v-3h-6zM29 32h1v10h-1z"/>
+    <path fill="#d3b677"
+      d="M24 26h4v1h-4zM29 33h2v2h-2z"/>
+
+    <!-- Sash and hem -->
+    <path fill="#9a6749"
+      d="M18 43h12v4H18z"/>
+    <path fill="#c0935a"
+      d="M19 43h10v1H19z"/>
+    <path fill="#b99558"
+      d="M17 54h15v2H17z"/>
+    <path fill="#d3b677"
+      d="M22 54h8v1h-8z"/>
+  </g>
+
+  <!-- Head -->
+  <g id="head">
+    <!-- Hair behind face -->
+    <path fill="#30272b"
+      d="M21 3h9v2h3v3h2v8h-3v6h-4v3H18v-3h-3V10h2V6h4z"/>
+    <path fill="#514044"
+      d="M20 6h9v1h-9zM17 10h3v9h-3z"/>
+    <path fill="#68504c"
+      d="M21 7h5v1h-5z"/>
+
+    <!-- Right-facing profile -->
+    <path fill="#dfb184"
+      d="M25 10h7v2h2v4h2v2h-2v3h-2v2h-6v-2h-3v-8h2z"/>
+    <path fill="#efc79a"
+      d="M27 12h5v3h-5zM29 15h3v4h-3z"/>
+    <path fill="#c99575"
+      d="M24 17h3v4h-3zM27 22h5v1h-5zM34 17h2v1h-2z"/>
+
+    <!-- Side-swept fringe -->
+    <path fill="#30272b"
+      d="M23 9h9v2h1v2h-3v-2h-4v4h-3z"/>
+    <path fill="#514044"
+      d="M25 9h5v1h-5z"/>
+
+    <!-- Ear -->
+    <path fill="#c99575"
+      d="M23 15h3v5h-3z"/>
+    <path fill="#dfb184"
+      d="M24 16h2v3h-2z"/>
+
+    <!-- Relaxed eyebrow and bright eye -->
+    <path fill="#655044"
+      d="M29 14h4v1h-4z"/>
+    <path fill="#f1d6b2"
+      d="M29 16h4v3h-4z"/>
+    <path fill="#795747"
+      d="M29 16h4v1h-4z"/>
+    <path fill="#30272b"
+      d="M31 16h2v3h-2z"/>
+    <path fill="#f7e4c7"
+      d="M31 16h1v1h-1z"/>
+
+    <!-- Cheek and gentle smile -->
+    <path fill="#d69a81"
+      d="M29 20h3v1h-3z"/>
+    <path fill="#a96b60"
+      d="M32 20h2v1h-2zM31 21h2v1h-2z"/>
+
+    <!-- Gold earring -->
+    <path fill="#b99558"
+      d="M24 20h2v3h-2z"/>
+    <path fill="#e0c68a"
+      d="M24 20h1v2h-1z"/>
+  </g>
+
+  <!-- Still braid -->
+  <g id="braid">
+    <path fill="#30272b"
+      d="M17 19h4v11h-1v3h1v4h-1v4h-3v-4h-1v-4h1v-3h-1v-4h1z"/>
+    <path fill="#514044"
+      d="M18 21h2v4h-2zM18 27h2v3h-2z
+         M17 32h2v2h-2zM18 36h2v2h-2z"/>
+    <path fill="#b99558"
+      d="M17 40h3v2h-3z"/>
+    <path fill="#d3b677"
+      d="M17 40h2v1h-2z"/>
+    <path fill="#30272b"
+      d="M18 42h2v3h-2z"/>
+  </g>
+
+  <!-- Unified shoulder, sleeve, and hand -->
+  <g id="near-arm">
+    <path fill="#30272b"
+      d="M21 28h6v2h2v7h-1v6h-1v6h-5v-6h-1v-6h-1v-6h1z"/>
+    <path fill="#365d59"
+      d="M22 29h4v2h2v5h-1v7h-5v-7h-1v-4h1z"/>
+    <path fill="#52766b"
+      d="M23 30h3v4h-1v7h-2z"/>
+
+    <!-- Gold cuff -->
+    <path fill="#b99558"
+      d="M22 41h5v3h-5z"/>
+    <path fill="#d3b677"
+      d="M23 41h3v1h-3z"/>
+
+    <!-- Relaxed hand -->
+    <path fill="#bd8865"
+      d="M22 44h5v5h-4v-1h-1z"/>
+    <path fill="#dfb184"
+      d="M23 44h3v3h-3z"/>
+  </g>
+</svg>

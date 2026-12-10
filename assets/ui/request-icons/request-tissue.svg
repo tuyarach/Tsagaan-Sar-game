@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="60" height="60" viewBox="0 0 24 24"
+     shape-rendering="crispEdges">
+  <title>Request — tissue to clean a spill</title>
+
+  <!-- Speech bubble outline and tail -->
+  <path fill="#30272b"
+    d="M4 1h16v1h2v2h1v13h-1v2h-2v1h-5v1h-1v1h-1v1h-2v-3H4v-1H2v-2H1V4h1V2h2z"/>
+
+  <!-- Warm ivory background -->
+  <path fill="#eadcbd"
+    d="M4 3h16v1h1v13h-1v1h-6v2h-1v1h-1v-3H4v-1H3v4h1z"/>
+
+  <!-- Bubble highlight -->
+  <path fill="#f7e9cd"
+    d="M5 3h14v1H5zM3 5h1v8H3z"/>
+
+  <!-- Tissue box -->
+  <g id="tissue-box">
+
+    <!-- Box outline -->
+    <path fill="#30272b"
+      d="M7 9h10v1h2v1h1v5h-1v1H5v-1H4v-5h1v-1h2z"/>
+
+    <!-- Top surface -->
+    <path fill="#6b8a7b"
+      d="M7 10h10v1h2v1H5v-1h2z"/>
+
+    <!-- Front face -->
+    <path fill="#52766b"
+      d="M5 12h13v4H5z"/>
+
+    <!-- Shaded side -->
+    <path fill="#365d59"
+      d="M18 12h1v4h-1zM6 16h12v1H6z"/>
+
+    <!-- Front highlight -->
+    <path fill="#8fa99a"
+      d="M6 12h11v1H6z"/>
+
+    <!-- Tissue opening -->
+    <path fill="#30272b"
+      d="M9 10h6v1H9z"/>
+
+    <!-- Simple cream label -->
+    <path fill="#eadcbd"
+      d="M9 14h5v1H9z"/>
+  </g>
+
+  <!-- Tissue rising from the box -->
+  <g id="tissue">
+
+    <!-- Blue-gray outline separates white tissue from bubble -->
+    <path fill="#6c8491"
+      d="M8 4h4v1h2V4h2v3h-1v2h-1v2h-4V9H9V7H8z"/>
+
+    <!-- White paper -->
+    <path fill="#f4faf7"
+      d="M9 5h2v1h3V5h1v2h-1v2h-1v1h-2V8h-1V7H9z"/>
+
+    <!-- Fold shading -->
+    <path fill="#c3d5dc"
+      d="M11 6h1v2h1v2h-2z"/>
+
+    <!-- Fold highlight -->
+    <path fill="#ffffff"
+      d="M9 5h1v2H9zM13 6h1v2h-1z"/>
+  </g>
+</svg>

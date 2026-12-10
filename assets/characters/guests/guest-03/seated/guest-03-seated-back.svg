@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120" height="160" viewBox="0 0 48 64"
+     shape-rendering="crispEdges">
+  <title>Older Mongolian male guest — seated facing away</title>
+
+  <!-- Bent legs and boots -->
+  <g id="legs">
+    <!-- Screen-left leg -->
+    <path fill="#30272b"
+      d="M13 43h11v10h-2v10H11v-5h2z"/>
+    <path fill="#9a794c"
+      d="M15 45h7v6h-2v5h-5z"/>
+    <path fill="#73583e"
+      d="M15 50h6v3h-6z"/>
+    <path fill="#655044"
+      d="M13 58h7v3h-7z"/>
+
+    <!-- Screen-right leg -->
+    <path fill="#30272b"
+      d="M25 43h11v15h2v5H27V53h-2z"/>
+    <path fill="#9a794c"
+      d="M27 45h7v11h-5v-5h-2z"/>
+    <path fill="#73583e"
+      d="M28 50h6v3h-6z"/>
+    <path fill="#655044"
+      d="M29 58h7v3h-7z"/>
+  </g>
+
+  <!-- Screen-left arm bends forward behind torso -->
+  <g id="arm-screen-left">
+    <path fill="#30272b"
+      d="M20 25h-6v2h-4v5H8v9h2v3h11v-5h-6v-5h3v-3h2z"/>
+    <path fill="#9a794c"
+      d="M19 27h-4v2h-3v5h-2v6h2v2h8v-2h-7v-6h3v-3h3z"/>
+    <path fill="#b99a65"
+      d="M11 34h3v5h-3z"/>
+
+    <!-- Teal cuff -->
+    <path fill="#365d59"
+      d="M16 39h3v5h-3z"/>
+    <path fill="#6b8a7b"
+      d="M16 39h2v1h-2z"/>
+
+    <!-- Hand, covered by torso -->
+    <path fill="#b78060"
+      d="M19 40h4v3h-4z"/>
+  </g>
+
+  <!-- Screen-right arm bends forward behind torso -->
+  <g id="arm-screen-right">
+    <path fill="#30272b"
+      d="M28 25h6v2h4v5h2v9h-2v3H27v-5h6v-5h-3v-3h-2z"/>
+    <path fill="#9a794c"
+      d="M29 27h4v2h3v5h2v6h-2v2h-8v-2h7v-6h-3v-3h-3z"/>
+    <path fill="#73583e"
+      d="M35 34h3v5h-3z"/>
+
+    <!-- Teal cuff -->
+    <path fill="#365d59"
+      d="M29 39h3v5h-3z"/>
+    <path fill="#6b8a7b"
+      d="M30 39h2v1h-2z"/>
+
+    <!-- Hand, covered by torso -->
+    <path fill="#b78060"
+      d="M25 40h4v3h-4z"/>
+  </g>
+
+  <!-- Nape -->
+  <path fill="#b78060"
+    d="M20 20h9v8h-9z"/>
+  <path fill="#d8aa80"
+    d="M22 22h5v4h-5z"/>
+
+  <!-- Back of seated ochre deel -->
+  <g id="body">
+    <!-- Torso covers inner arms and hands -->
+    <path fill="#30272b"
+      d="M17 25h15v9h2v6h3v10H11V40h3v-6h3z"/>
+    <path fill="#9a794c"
+      d="M18 27h13v8h1v6h3v7H13v-7h3v-6h2z"/>
+
+    <!-- Back fabric highlights -->
+    <path fill="#b99a65"
+      d="M18 30h5v9h-5zM14 43h8v3h-8z"/>
+    <path fill="#a98957"
+      d="M26 30h3v9h-3zM27 43h7v3h-7z"/>
+
+    <!-- Fabric folds -->
+    <path fill="#73583e"
+      d="M29 35h3v5h-3z
+         M23 43h2v5h-2z
+         M14 47h8v1h-8z
+         M27 47h7v1h-7z"/>
+
+    <!-- Back of teal standing collar -->
+    <path fill="#365d59"
+      d="M19 25h11v4H19z"/>
+    <path fill="#6b8a7b"
+      d="M20 26h9v1h-9z"/>
+    <path fill="#9a794c"
+      d="M21 28h7v2h-7z"/>
+
+    <!-- Teal sash -->
+    <path fill="#365d59"
+      d="M15 39h18v3H15z"/>
+    <path fill="#6b8a7b"
+      d="M16 39h16v1H16z"/>
+    <path fill="#284743"
+      d="M28 40h4v2h-4z"/>
+
+    <!-- Teal hem -->
+    <path fill="#365d59"
+      d="M13 48h22v2H13z"/>
+    <path fill="#6b8a7b"
+      d="M14 48h9v1h-9z"/>
+  </g>
+
+  <!-- Back of head: matches Guest 03's rear idle -->
+  <g id="head">
+    <!-- Ears -->
+    <path fill="#b78060"
+      d="M13 13h4v7h-4zM32 13h4v7h-4z"/>
+    <path fill="#d8aa80"
+      d="M14 14h2v4h-2zM33 14h2v4h-2z"/>
+
+    <!-- Hair silhouette -->
+    <path fill="#51494a"
+      d="M18 3h12v2h3v3h2v12h-2v2h-3v2H19v-2h-3v-2h-2V9h1V6h3z"/>
+
+    <!-- Gray hair -->
+    <path fill="#8a8580"
+      d="M19 5h10v2h3v3h1v9h-3v2H19v-2h-3V10h1V7h2z"/>
+
+    <!-- Crown and side highlights -->
+    <path fill="#b8b0a1"
+      d="M20 5h9v1h-9z
+         M18 8h4v2h-4z
+         M17 11h2v6h-2z"/>
+
+    <!-- Right-side shading -->
+    <path fill="#736f6b"
+      d="M30 10h3v9h-3zM28 19h3v2h-3z"/>
+
+    <!-- Tapered hairline at nape -->
+    <path fill="#736f6b"
+      d="M19 20h11v1H19zM21 21h7v1h-7z"/>
+  </g>
+</svg>

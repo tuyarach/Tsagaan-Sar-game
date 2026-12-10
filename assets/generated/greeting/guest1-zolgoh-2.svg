@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="56" viewBox="0 0 48 89.6" shape-rendering="crispEdges">
+  <title>Zolgoh — elder forearms above</title>
+  <g><g id="zolgoh-far-arm"><path d="M20 29L14 33L0 24" fill="none" stroke="#30272b" stroke-width="8" stroke-linejoin="round" /><path d="M20 29L14 33L0 24" fill="none" stroke="#80504e" stroke-width="6" stroke-linejoin="round" /><path d="M20 29L14 33L0 24" fill="none" stroke="#99665c" stroke-width="2" stroke-linejoin="round" /><rect x="-2" y="21" width="4" height="5" fill="#b99558" /><path d="M-1 22h5v3h-1v1h-4z" fill="#30272b" /><path d="M-1 23h4v2h-4z" fill="#dfb184" /></g><g id="zolgoh-side-profile" transform="translate(48 0) scale(-1 1)"><path fill="#30272b" d="M18 51h6v7h4v5H18z" />
+  <path fill="#59453d" d="M21 59h6v2h-6z" />
+  <path fill="#30272b" d="M22 51h7v7h4v5H22z" />
+  <path fill="#755947" d="M25 59h7v2h-7z" />
+  <path fill="#a07b50" d="M24 56h4v1h-4z" />
+  <path fill="#30272b" d="M22 20h9v9h-9z" />
+  <path fill="#bd8865" d="M24 21h6v8h-6z" />
+  <path fill="#dfb184" d="M27 22h3v5h-3z" />
+  <g id="body">
+    <path fill="#30272b" d="M21 25h8v2h3v7h-1v10h2v8h1v6H15v-7h1V36h1v-7h4z" />
+    <path fill="#80504e" d="M21 27h7v2h2v6h-1v9h2v8h1v4H17v-5h1V36h1v-6h2z" />
+    <path fill="#99665c" d="M22 29h4v13h-4zM21 47h4v7h-4z" />
+    <path fill="#623e42" d="M18 35h3v8h-3zM18 47h3v9h-3zM28 47h2v9h-2z" />
+    <path fill="#b99558" d="M23 25h6v3h2v3h-2v-3h-6zM29 32h1v10h-1z" />
+    <path fill="#d3b677" d="M24 26h4v1h-4zM29 33h2v2h-2z" />
+    <path fill="#a58350" d="M18 43h12v4H18z" />
+    <path fill="#cfad6e" d="M19 43h10v1H19z" />
+    <path fill="#b99558" d="M17 54h15v2H17z" />
+    <path fill="#d3b677" d="M22 54h8v1h-8z" />
+  </g>
+  <g id="head">
+    <path fill="#30272b" d="M21 3h9v2h3v3h2v8h-3v6h-4v3H18v-3h-3V10h2V6h4z" />
+    <path fill="#514044" d="M20 6h9v1h-9zM17 10h3v9h-3z" />
+    <path fill="#68504c" d="M21 7h5v1h-5z" />
+    <path fill="#dfb184" d="M25 10h7v2h2v4h2v2h-2v3h-2v2h-6v-2h-3v-8h2z" />
+    <path fill="#efc79a" d="M27 12h5v3h-5zM29 15h3v4h-3z" />
+    <path fill="#c99575" d="M24 17h3v4h-3zM27 22h5v1h-5zM34 17h2v1h-2z" />
+    <path fill="#30272b" d="M23 9h9v2h1v2h-3v-2h-4v4h-3z" />
+    <path fill="#514044" d="M25 9h5v1h-5z" />
+    <path fill="#bd8865" d="M23 15h3v5h-3z" />
+    <path fill="#dfb184" d="M24 16h2v3h-2z" />
+    <path fill="#514044" d="M29 14h4v1h-4z" />
+    <path fill="#f1d6b2" d="M29 16h4v2h-4z" />
+    <path fill="#30272b" d="M31 16h2v2h-2z" />
+    <path fill="#f7e4c7" d="M31 16h1v1h-1z" />
+    <path fill="#d69a81" d="M28 20h2v1h-2z" />
+    <path fill="#965f50" d="M31 22h2v1h-2z" />
+  </g>
+  </g><g id="zolgoh-near-arm"><path d="M24 29L16 33L0 28" fill="none" stroke="#30272b" stroke-width="8" stroke-linejoin="round" /><path d="M24 29L16 33L0 28" fill="none" stroke="#80504e" stroke-width="6" stroke-linejoin="round" /><path d="M24 29L16 33L0 28" fill="none" stroke="#99665c" stroke-width="2" stroke-linejoin="round" /><rect x="-2" y="25" width="4" height="5" fill="#b99558" /><path d="M-1 26h5v3h-1v1h-4z" fill="#30272b" /><path d="M-1 27h4v2h-4z" fill="#dfb184" /></g></g></svg>

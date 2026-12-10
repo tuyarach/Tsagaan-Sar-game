@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="50" height="40" viewBox="0 0 20 16"
+     shape-rendering="crispEdges">
+  <title>Plate of Mongolian buuz</title>
+
+  <!-- Plate silhouette -->
+  <path fill="#514044"
+    d="M4 8h12v1h3v2h1v2h-2v1h-2v1H4v-1H2v-1H0v-2h1V9h3z"/>
+
+  <!-- Plate surface -->
+  <path fill="#ded3b7"
+    d="M4 9h12v1h3v2h-2v1H3v-1H1v-2h3z"/>
+
+  <!-- Recessed center -->
+  <path fill="#b8aa8e"
+    d="M5 9h10v1h2v2H3v-2h2z"/>
+
+  <!-- Front rim -->
+  <path fill="#f0e3c5"
+    d="M2 12h3v1h10v-1h3v1h-2v1H4v-1H2z"/>
+  <path fill="#a3967f"
+    d="M5 14h10v1H5z"/>
+
+  <!-- Back-left buuz -->
+  <g id="buuz-back-left">
+    <path fill="#a88e68"
+      d="M5 2h2v1h2v2h1v2H8v1H4V7H3V5h1V3h1z"/>
+    <path fill="#dfcba0"
+      d="M5 3h2v1h1v2h1v1H4V5h1z"/>
+    <path fill="#f3e3bd"
+      d="M5 4h1v2H4V5h1z"/>
+    <path fill="#b59b73"
+      d="M6 3h1v2H6zM7 5h1v2H7z"/>
+    <path fill="#80674e"
+      d="M5 2h2v1H5z"/>
+  </g>
+
+  <!-- Back-right buuz -->
+  <g id="buuz-back-right">
+    <path fill="#a88e68"
+      d="M12 2h2v1h2v2h1v2h-2v1h-4V7h-1V5h1V3h1z"/>
+    <path fill="#dfcba0"
+      d="M12 3h2v1h1v2h1v1h-5V5h1z"/>
+    <path fill="#f3e3bd"
+      d="M12 4h1v2h-2V5h1z"/>
+    <path fill="#b59b73"
+      d="M13 3h1v2h-1zM14 5h1v2h-1z"/>
+    <path fill="#80674e"
+      d="M12 2h2v1h-2z"/>
+  </g>
+
+  <!-- Front-left buuz -->
+  <g id="buuz-front-left">
+    <path fill="#a88e68"
+      d="M3 6h2v1h2v2h1v2H6v1H2v-1H1V9h1V7h1z"/>
+    <path fill="#dfcba0"
+      d="M3 7h2v1h1v2h1v1H2V9h1z"/>
+    <path fill="#f3e3bd"
+      d="M3 8h1v2H2V9h1z"/>
+    <path fill="#b59b73"
+      d="M4 7h1v2H4zM5 9h1v2H5z"/>
+    <path fill="#80674e"
+      d="M3 6h2v1H3z"/>
+  </g>
+
+  <!-- Front-right buuz -->
+  <g id="buuz-front-right">
+    <path fill="#a88e68"
+      d="M15 6h2v1h1v2h1v2h-1v1h-4v-1h-2V9h1V7h2z"/>
+    <path fill="#dfcba0"
+      d="M15 7h2v2h1v2h-5v-1h1V8h1z"/>
+    <path fill="#f3e3bd"
+      d="M15 8h1v2h-2V9h1z"/>
+    <path fill="#b59b73"
+      d="M16 7h1v2h-1zM17 9h1v2h-1z"/>
+    <path fill="#80674e"
+      d="M15 6h2v1h-2z"/>
+  </g>
+
+  <!-- Front-center buuz -->
+  <g id="buuz-front-center">
+    <path fill="#a88e68"
+      d="M9 5h2v1h2v2h1v3h-2v1H8v-1H6V8h1V6h2z"/>
+    <path fill="#dfcba0"
+      d="M9 6h2v1h1v2h1v2H7V9h1V7h1z"/>
+    <path fill="#f3e3bd"
+      d="M9 7h1v2H8V8h1zM8 9h1v1H8z"/>
+    <path fill="#b59b73"
+      d="M10 6h1v3h-1zM11 8h1v2h-1zM9 10h3v1H9z"/>
+    <path fill="#80674e"
+      d="M9 5h2v1H9z"/>
+  </g>
+</svg>

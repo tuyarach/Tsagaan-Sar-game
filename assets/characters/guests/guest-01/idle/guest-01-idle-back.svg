@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120" height="160" viewBox="0 0 48 64"
+     shape-rendering="crispEdges">
+  <title>Mongolian male guest — standing facing away</title>
+
+  <!-- Boots -->
+  <g id="boots">
+    <path fill="#30272b"
+      d="M14 52h9v11H12v-5h2z
+         M26 52h9v6h2v5H26z"/>
+    <path fill="#655044"
+      d="M14 58h7v3h-7zM28 58h7v3h-7z"/>
+    <path fill="#95734e"
+      d="M15 57h6v1h-6zM28 57h6v1h-6z"/>
+  </g>
+
+  <!-- Left sleeve and hand -->
+  <g id="arm-screen-left">
+    <path fill="#30272b"
+      d="M20 25h-6v2h-4v4H7v13h2v6h6v-6h3V35h2z"/>
+    <path fill="#80504e"
+      d="M19 27h-4v2h-3v4H9v10h6V34h4z"/>
+    <path fill="#99665c"
+      d="M12 33h3v8h-3z"/>
+
+    <!-- Gold cuff -->
+    <path fill="#b99558"
+      d="M9 41h6v3H9z"/>
+    <path fill="#d3b677"
+      d="M10 41h4v1h-4z"/>
+
+    <!-- Back of hand -->
+    <path fill="#bd8865"
+      d="M9 44h6v6h-5v-2H9z"/>
+    <path fill="#c99575"
+      d="M10 44h4v3h-4z"/>
+  </g>
+
+  <!-- Right sleeve and hand -->
+  <g id="arm-screen-right">
+    <path fill="#30272b"
+      d="M28 25h6v2h4v4h3v13h-2v6h-6v-6h-3V35h-2z"/>
+    <path fill="#80504e"
+      d="M29 27h4v2h3v4h3v10h-6V34h-4z"/>
+    <path fill="#623e42"
+      d="M36 34h3v7h-3z"/>
+
+    <!-- Gold cuff -->
+    <path fill="#b99558"
+      d="M33 41h6v3h-6z"/>
+    <path fill="#d3b677"
+      d="M34 41h4v1h-4z"/>
+
+    <!-- Back of hand -->
+    <path fill="#bd8865"
+      d="M33 44h6v4h-1v2h-5z"/>
+    <path fill="#c99575"
+      d="M34 44h4v3h-4z"/>
+  </g>
+
+  <!-- Nape -->
+  <path fill="#bd8865"
+    d="M20 20h9v8h-9z"/>
+  <path fill="#c99575"
+    d="M22 22h5v4h-5z"/>
+
+  <!-- Back of burgundy deel -->
+  <g id="body">
+
+    <!-- Torso overlaps the inner shoulder edges -->
+    <path fill="#30272b"
+      d="M17 25h15v10h1v10h2v13H12V45h2V35h3z"/>
+    <path fill="#80504e"
+      d="M18 27h13v9h1v9h1v11H14V45h2V36h2z"/>
+
+    <!-- Fabric highlights -->
+    <path fill="#99665c"
+      d="M18 30h5v12h-5zM16 48h6v6h-6z"/>
+    <path fill="#895953"
+      d="M26 30h3v11h-3z"/>
+
+    <!-- Fabric folds -->
+    <path fill="#623e42"
+      d="M29 35h2v10h-2z
+         M27 48h5v8h-5z
+         M23 49h2v7h-2z"/>
+
+    <!-- Back of standing collar -->
+    <path fill="#b99558"
+      d="M19 25h11v4H19z"/>
+    <path fill="#d3b677"
+      d="M20 26h9v1h-9z"/>
+    <path fill="#80504e"
+      d="M21 28h7v2h-7z"/>
+
+    <!-- Cloth sash -->
+    <path fill="#a58350"
+      d="M15 43h18v4H15z"/>
+    <path fill="#cfad6e"
+      d="M16 43h16v1H16z"/>
+    <path fill="#80613e"
+      d="M27 44h4v3h-4z"/>
+
+    <!-- Gold hem -->
+    <path fill="#b99558"
+      d="M14 54h19v2H14z"/>
+    <path fill="#d3b677"
+      d="M15 54h9v1h-9z"/>
+  </g>
+
+  <!-- Back of head -->
+  <g id="head">
+
+    <!-- Ears -->
+    <path fill="#bd8865"
+      d="M13 13h4v7h-4zM32 13h4v7h-4z"/>
+    <path fill="#c99575"
+      d="M14 14h2v4h-2zM33 14h2v4h-2z"/>
+
+    <!-- Short dark hair -->
+    <path fill="#30272b"
+      d="M18 3h12v2h3v3h2v12h-2v2h-3v2H19v-2h-3v-2h-2V9h1V6h3z"/>
+
+    <!-- Soft crown highlight -->
+    <path fill="#514044"
+      d="M19 5h10v2H19z
+         M17 8h4v2h-4z
+         M16 11h3v7h-3z"/>
+    <path fill="#68504c"
+      d="M20 5h6v1h-6z"/>
+
+    <!-- Right-side shading -->
+    <path fill="#403237"
+      d="M30 9h3v10h-3z"/>
+
+    <!-- Tapered hairline at nape -->
+    <path fill="#514044"
+      d="M19 20h11v1H19zM21 21h7v1h-7z"/>
+  </g>
+</svg>

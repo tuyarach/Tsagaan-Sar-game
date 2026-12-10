@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120" height="160" viewBox="0 0 48 64"
+     shape-rendering="crispEdges">
+  <title>Older Mongolian female guest — seated facing away</title>
+
+  <!-- Bent legs and boots -->
+  <g id="legs">
+    <path fill="#30272b"
+      d="M14 43h10v10h-2v10H12v-5h2z"/>
+    <path fill="#975f50"
+      d="M16 45h6v6h-2v5h-4z"/>
+    <path fill="#70463f"
+      d="M16 50h5v3h-5z"/>
+    <path fill="#655044"
+      d="M14 58h6v3h-6z"/>
+
+    <path fill="#30272b"
+      d="M25 43h10v15h2v5H27V53h-2z"/>
+    <path fill="#975f50"
+      d="M27 45h6v11h-4v-5h-2z"/>
+    <path fill="#70463f"
+      d="M28 50h5v3h-5z"/>
+    <path fill="#655044"
+      d="M29 58h6v3h-6z"/>
+  </g>
+
+  <!-- Screen-left arm bends forward behind torso -->
+  <g id="arm-screen-left">
+    <path fill="#30272b"
+      d="M20 26h-5v2h-4v4H9v9h2v3h10v-5h-6v-5h3v-3h2z"/>
+    <path fill="#975f50"
+      d="M19 28h-3v2h-3v4h-2v6h2v2h7v-2h-7v-6h3v-3h3z"/>
+    <path fill="#b78069"
+      d="M12 34h2v5h-2z"/>
+
+    <!-- Blue-gray cuff -->
+    <path fill="#40556b"
+      d="M16 39h3v5h-3z"/>
+    <path fill="#78909c"
+      d="M16 39h2v1h-2z"/>
+
+    <!-- Hand, covered by torso -->
+    <path fill="#b78060"
+      d="M19 40h4v3h-4z"/>
+  </g>
+
+  <!-- Screen-right arm bends forward behind torso -->
+  <g id="arm-screen-right">
+    <path fill="#30272b"
+      d="M28 26h5v2h4v4h2v9h-2v3H27v-5h6v-5h-3v-3h-2z"/>
+    <path fill="#975f50"
+      d="M29 28h3v2h3v4h2v6h-2v2h-7v-2h7v-6h-3v-3h-3z"/>
+    <path fill="#70463f"
+      d="M35 34h2v5h-2z"/>
+
+    <!-- Blue-gray cuff -->
+    <path fill="#40556b"
+      d="M29 39h3v5h-3z"/>
+    <path fill="#78909c"
+      d="M30 39h2v1h-2z"/>
+
+    <!-- Hand, covered by torso -->
+    <path fill="#b78060"
+      d="M25 40h4v3h-4z"/>
+  </g>
+
+  <!-- Nape -->
+  <path fill="#b78060"
+    d="M21 21h7v8h-7z"/>
+  <path fill="#d8aa80"
+    d="M22 23h4v4h-4z"/>
+
+  <!-- Back of seated brick-red deel -->
+  <g id="body">
+    <!-- Torso covers inner arms and hands -->
+    <path fill="#30272b"
+      d="M18 26h13v8h2v6h3v10H12V40h3v-6h3z"/>
+    <path fill="#975f50"
+      d="M19 28h11v7h1v6h3v7H14v-7h3v-6h2z"/>
+
+    <!-- Back fabric highlights -->
+    <path fill="#b78069"
+      d="M19 30h4v9h-4zM16 43h6v4h-6z"/>
+    <path fill="#a56e5c"
+      d="M26 30h3v9h-3zM27 43h6v4h-6z"/>
+
+    <!-- Fabric folds -->
+    <path fill="#70463f"
+      d="M29 35h2v5h-2z
+         M23 43h2v5h-2z
+         M15 47h7v1h-7z
+         M27 47h6v1h-6z"/>
+
+    <!-- Back of blue-gray collar -->
+    <path fill="#40556b"
+      d="M19 26h11v3H19z"/>
+    <path fill="#78909c"
+      d="M20 26h9v1h-9z"/>
+    <path fill="#975f50"
+      d="M21 28h7v2h-7z"/>
+
+    <!-- Blue-gray sash -->
+    <path fill="#40556b"
+      d="M16 39h16v3H16z"/>
+    <path fill="#78909c"
+      d="M17 39h14v1H17z"/>
+    <path fill="#2d3d50"
+      d="M28 40h3v2h-3z"/>
+
+    <!-- Hem -->
+    <path fill="#40556b"
+      d="M14 48h20v2H14z"/>
+    <path fill="#78909c"
+      d="M15 48h8v1h-8z"/>
+  </g>
+
+  <!-- Back of head -->
+  <g id="head">
+    <!-- Ears -->
+    <path fill="#b78060"
+      d="M15 14h3v6h-3zM31 14h3v6h-3z"/>
+
+    <!-- Hair silhouette -->
+    <path fill="#51494a"
+      d="M19 3h10v1h3v2h2v4h1v11h-3v3H17v-2h-3V11h1V7h2V5h2z"/>
+
+    <!-- Silver hair -->
+    <path fill="#8a8580"
+      d="M19 5h10v1h3v4h1v10h-2v2H18v-2h-2V11h1V7h2z"/>
+
+    <!-- Crown and side highlights -->
+    <path fill="#b8b0a1"
+      d="M20 5h8v1h-8zM17 10h2v8h-2z"/>
+    <path fill="#c9c1b1"
+      d="M21 6h5v1h-5z"/>
+
+    <!-- Right-side shading -->
+    <path fill="#736f6b"
+      d="M30 10h2v10h-2z"/>
+
+    <!-- Hair gathered toward bun -->
+    <path fill="#b8b0a1"
+      d="M19 18h3v2h5v-2h3v3h-3v2h-5v-2h-3z"/>
+
+    <!-- Gold earrings -->
+    <path fill="#b99558"
+      d="M16 20h1v2h-1zM32 20h1v2h-1z"/>
+  </g>
+
+  <!-- Silver low bun -->
+  <g id="hair-bun">
+    <path fill="#51494a"
+      d="M21 19h7v1h2v2h1v4h-2v2h-8v-1h-2v-2h-1v-3h1v-2h2z"/>
+    <path fill="#8a8580"
+      d="M22 20h5v1h2v4h-2v2h-5v-1h-2v-3h1v-2h1z"/>
+    <path fill="#b8b0a1"
+      d="M22 21h4v1h-4zM21 22h1v2h-1z"/>
+    <path fill="#736f6b"
+      d="M26 24h3v1h-2v2h-3v-1h2z"/>
+  </g>
+</svg>

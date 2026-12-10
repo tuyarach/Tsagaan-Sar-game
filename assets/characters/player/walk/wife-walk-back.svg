@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120" height="160" viewBox="0 0 48 64"
+     shape-rendering="crispEdges">
+  <title>Mongolian household wife — walking away</title>
+
+  <!-- Left boot -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0;0 -2;0 0;0 1;0 0"
+      keyTimes="0;.25;.5;.75;1"
+      dur=".64s" repeatCount="indefinite"
+      calcMode="discrete"/>
+
+    <path fill="#30272b"
+      d="M15 51h8v12h-9v-5h1z"/>
+    <path fill="#655044"
+      d="M16 57h5v4h-5z"/>
+    <path fill="#95734e"
+      d="M16 57h5v1h-5z"/>
+  </g>
+
+  <!-- Right boot -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0;0 1;0 0;0 -2;0 0"
+      keyTimes="0;.25;.5;.75;1"
+      dur=".64s" repeatCount="indefinite"
+      calcMode="discrete"/>
+
+    <path fill="#30272b"
+      d="M26 51h8v7h1v5h-9z"/>
+    <path fill="#655044"
+      d="M28 57h5v4h-5z"/>
+    <path fill="#95734e"
+      d="M28 57h5v1h-5z"/>
+  </g>
+
+  <!-- Body bob -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0;0 -1;0 0;0 -1;0 0"
+      keyTimes="0;.25;.5;.75;1"
+      dur=".64s" repeatCount="indefinite"
+      calcMode="discrete"/>
+
+    <!-- Left shoulder and arm: one connected piece -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 1;0 0;0 -1;0 0"
+        keyTimes="0;.25;.5;.75;1"
+        dur=".64s" repeatCount="indefinite"
+        calcMode="discrete"/>
+
+      <path fill="#30272b"
+        d="M21 26h-5v2h-5v4H8v12h2v5h5v-5h3V36h3z"/>
+      <path fill="#365d59"
+        d="M20 27h-3v3h-4v4h-3v9h5V35h5z"/>
+      <path fill="#52766b"
+        d="M13 34h2v7h-2z"/>
+
+      <path fill="#b99558"
+        d="M10 41h5v3h-5z"/>
+      <path fill="#d3b677"
+        d="M11 41h3v1h-3z"/>
+      <path fill="#bd8865"
+        d="M10 44h5v5h-4v-2h-1z"/>
+      <path fill="#dfb184"
+        d="M11 44h3v3h-3z"/>
+    </g>
+
+    <!-- Right shoulder and arm: one connected piece -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 -1;0 0;0 1;0 0"
+        keyTimes="0;.25;.5;.75;1"
+        dur=".64s" repeatCount="indefinite"
+        calcMode="discrete"/>
+
+      <path fill="#30272b"
+        d="M27 26h5v2h4v4h3v12h-2v5h-5v-5h-3V36h-2z"/>
+      <path fill="#365d59"
+        d="M28 27h3v3h3v4h3v9h-5V35h-4z"/>
+      <path fill="#284743"
+        d="M35 35h2v6h-2z"/>
+
+      <path fill="#b99558"
+        d="M32 41h5v3h-5z"/>
+      <path fill="#d3b677"
+        d="M33 41h3v1h-3z"/>
+      <path fill="#bd8865"
+        d="M32 44h5v3h-1v2h-4z"/>
+      <path fill="#dfb184"
+        d="M33 44h3v3h-3z"/>
+    </g>
+
+    <!-- Back of the deel covers inner shoulder overlaps -->
+    <path fill="#30272b"
+      d="M18 26h13v8h1v11h2v13H13V45h3V34h2z"/>
+    <path fill="#365d59"
+      d="M19 28h11v7h1v10h2v11H15V45h2V35h2z"/>
+
+    <!-- Soft fabric highlights -->
+    <path fill="#52766b"
+      d="M19 30h4v11h-4zM17 48h5v6h-5z"/>
+    <path fill="#42675f"
+      d="M25 30h3v11h-3z"/>
+    <path fill="#284743"
+      d="M29 35h2v10h-2zM27 48h4v8h-4zM23 49h2v7h-2z"/>
+
+    <!-- Back collar -->
+    <path fill="#b99558"
+      d="M19 25h11v4H19z"/>
+    <path fill="#d3b677"
+      d="M20 26h9v1h-9z"/>
+    <path fill="#365d59"
+      d="M21 28h7v2h-7z"/>
+
+    <!-- Sash -->
+    <path fill="#9a6749"
+      d="M16 43h16v4H16z"/>
+    <path fill="#c0935a"
+      d="M17 43h14v1H17z"/>
+    <path fill="#79503d"
+      d="M28 44h3v3h-3z"/>
+
+    <!-- Gold hem -->
+    <path fill="#b99558"
+      d="M15 54h18v2H15z"/>
+    <path fill="#d3b677"
+      d="M16 54h8v1h-8z"/>
+    <path fill="#d3b677"
+      d="M18 52h1v1h-1zM29 52h1v1h-1z"/>
+
+    <!-- Ears and nape, mostly covered by hair -->
+    <path fill="#bd8865"
+      d="M14 14h3v6h-3zM32 14h3v6h-3z"/>
+    <path fill="#c99575"
+      d="M21 21h7v5h-7z"/>
+
+    <!-- Back of head -->
+    <path fill="#30272b"
+      d="M19 3h10v1h3v2h2v4h1v10h-2v3h-3v2H19v-2h-3v-3h-2V10h1V7h2V5h2z"/>
+    <path fill="#514044"
+      d="M19 6h10v2H19zM17 10h3v9h-3z"/>
+    <path fill="#68504c"
+      d="M20 6h7v1h-7z"/>
+    <path fill="#403237"
+      d="M29 9h3v10h-3zM20 20h9v3h-9z"/>
+
+    <!-- Hair gathered into a single braid -->
+    <path fill="#514044"
+      d="M20 18h3v2h3v-2h3v3h-3v3h-3v-3h-3z"/>
+
+    <!-- Fixed braid root -->
+    <path fill="#30272b"
+      d="M22 22h5v7h-5z"/>
+    <path fill="#514044"
+      d="M23 24h2v3h-2z"/>
+
+    <!-- Lower braid sways while overlapping the root -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;1 0;0 0;-1 0;0 0"
+        keyTimes="0;.25;.5;.75;1"
+        dur=".64s" repeatCount="indefinite"
+        calcMode="discrete"/>
+
+      <path fill="#30272b"
+        d="M22 26h5v4h-1v3h1v4h-1v4h-3v-4h-1v-4h1v-3h-1z"/>
+      <path fill="#514044"
+        d="M23 27h2v3h-2zM24 31h2v2h-2zM23 35h2v3h-2z"/>
+      <path fill="#68504c"
+        d="M23 27h1v1h-1zM24 32h1v1h-1z"/>
+
+      <!-- Gold braid tie -->
+      <path fill="#b99558"
+        d="M23 40h3v2h-3z"/>
+      <path fill="#d3b677"
+        d="M23 40h2v1h-2z"/>
+      <path fill="#30272b"
+        d="M24 42h2v3h-2z"/>
+    </g>
+  </g>
+</svg>

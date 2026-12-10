@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="160" viewBox="0 0 48 64" shape-rendering="crispEdges">
+  <title>Older Mongolian female guest — standing facing right</title>
+  <path fill="#30272b" d="M18 51h6v7h4v5H18z" />
+  <path fill="#59453d" d="M21 59h6v2h-6z" />
+  <path fill="#30272b" d="M22 51h7v7h4v5H22z" />
+  <path fill="#755947" d="M25 59h7v2h-7z" />
+  <path fill="#a07b50" d="M24 56h4v1h-4z" />
+  <g id="far-arm">
+    <path fill="#30272b" d="M25 27h6v4h3v11h-1v6h-5v-6h-3z" />
+    <path fill="#70463f" d="M27 29h3v4h2v9h-5z" />
+    <path fill="#40556b" d="M28 41h5v3h-5z" />
+    <path fill="#b78060" d="M28 44h5v4h-5z" />
+  </g>
+  <path fill="#30272b" d="M22 20h9v9h-9z" />
+  <path fill="#b78060" d="M24 21h6v8h-6z" />
+  <path fill="#d8aa80" d="M27 22h3v5h-3z" />
+  <g id="body">
+    <path fill="#30272b" d="M21 25h8v2h3v7h-1v10h2v8h1v6H15v-7h1V36h1v-7h4z" />
+    <path fill="#975f50" d="M21 27h7v2h2v6h-1v9h2v8h1v4H17v-5h1V36h1v-6h2z" />
+    <path fill="#b78069" d="M22 29h4v13h-4zM21 47h4v7h-4z" />
+    <path fill="#70463f" d="M18 35h3v8h-3zM18 47h3v9h-3zM28 47h2v9h-2z" />
+    <path fill="#40556b" d="M23 25h6v3h2v3h-2v-3h-6zM29 32h1v10h-1z" />
+    <path fill="#78909c" d="M24 26h4v1h-4zM29 33h2v2h-2z" />
+    <path fill="#40556b" d="M18 43h12v4H18z" />
+    <path fill="#78909c" d="M19 43h10v1H19z" />
+    <path fill="#40556b" d="M17 54h15v2H17z" />
+    <path fill="#78909c" d="M22 54h8v1h-8z" />
+  </g>
+  <g id="hair-bun">
+    <path fill="#51494a" d="M14 16h5v2h2v6h-2v2h-5v-2h-2v-6h2z" />
+    <path fill="#8a8580" d="M14 18h3v1h2v4h-4v-1h-1z" />
+    <path fill="#b8b0a1" d="M14 18h2v1h-2z" />
+  </g>
+  <g id="head">
+    <path fill="#736f6b" d="M21 3h8v1h3v2h2v4h1v7h-3v5h-4v3H19v-2h-3v-4h-1V10h2V6h4z" />
+    <path fill="#8a8580" d="M20 6h9v1h-9zM17 10h3v9h-3z" />
+    <path fill="#b8b0a1" d="M21 6h5v1h-5z" />
+    <path fill="#d8aa80" d="M25 10h7v2h2v4h2v2h-2v3h-2v2h-6v-2h-3v-8h2z" />
+    <path fill="#e8bd92" d="M27 12h5v3h-5zM29 15h3v4h-3z" />
+    <path fill="#bd8c6d" d="M24 17h3v4h-3zM27 22h5v1h-5zM34 17h2v1h-2z" />
+    <path fill="#736f6b" d="M23 9h9v2h1v2h-3v-2h-4v3h-1v2h-2z" />
+    <path fill="#8a8580" d="M25 9h5v1h-5z" />
+    <path fill="#b78060" d="M23 15h3v5h-3z" />
+    <path fill="#d8aa80" d="M24 16h2v3h-2z" />
+    <path fill="#736f6b" d="M29 14h4v1h-4z" />
+    <path fill="#f1d6b2" d="M29 16h4v2h-4z" />
+    <path fill="#30272b" d="M31 16h2v2h-2z" />
+    <path fill="#f7e4c7" d="M31 16h1v1h-1z" />
+    <path fill="#cd987b" d="M29 20h2v1h-2z" />
+    <path fill="#965f50" d="M32 20h2v1h-2zM31 21h2v1h-2z" />
+    <path fill="#b99558" d="M24 20h2v3h-2z" />
+    <path fill="#e0c68a" d="M24 20h1v2h-1z" />
+    <path fill="#bd8c6d" d="M27 12h4v1h-4zM28 19h3v1h-3z" />
+  </g>
+  <g id="near-arm">
+    <path fill="#30272b" d="M21 28h6v2h2v7h-1v6h-1v6h-5v-6h-1v-6h-1v-6h1z" />
+    <path fill="#975f50" d="M22 29h4v2h2v5h-1v7h-5v-7h-1v-4h1z" />
+    <path fill="#b78069" d="M23 30h3v4h-1v7h-2z" />
+    <path fill="#40556b" d="M22 41h5v3h-5z" />
+    <path fill="#78909c" d="M23 41h3v1h-3z" />
+    <path fill="#b78060" d="M22 44h5v5h-4v-1h-1z" />
+    <path fill="#d8aa80" d="M23 44h3v3h-3z" />
+  </g>
+</svg>

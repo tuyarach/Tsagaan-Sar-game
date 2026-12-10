@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="40" height="40" viewBox="0 0 16 16"
+     shape-rendering="crispEdges">
+  <title>Angry guest — request missed</title>
+
+  <g id="angry-face">
+    <!-- Pixel-rounded outline -->
+    <path fill="#80504e"
+      d="M5 1h6v1h3v2h1v6h-1v2h-3v1H5v-1H2v-2H1V4h1V2h3z"/>
+
+    <!-- Muted coral face -->
+    <path fill="#d58a78"
+      d="M5 2h6v1h2v2h1v4h-1v2h-2v1H5v-1H3V9H2V5h1V3h2z"/>
+
+    <!-- Soft highlight -->
+    <path fill="#e8ac94"
+      d="M5 2h5v1H5zM3 4h1v2H3z"/>
+
+    <!-- Eyebrows angled downward toward the center -->
+    <path fill="#514044"
+      d="M4 4h2v1h2v1H6V5H4z
+         M10 4h2v1h-2v1H8V5h2z"/>
+
+    <!-- Eyes -->
+    <path fill="#30272b"
+      d="M5 6h2v1H5zM9 6h2v1H9z"/>
+
+    <!-- Frown -->
+    <path fill="#514044"
+      d="M6 8h4v1H6zM5 9h1v1H5zM10 9h1v1h-1z"/>
+  </g>
+</svg>

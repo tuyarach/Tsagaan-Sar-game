@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="60" height="60" viewBox="0 0 24 24"
+     shape-rendering="crispEdges">
+  <title>Guest request — Mongolian milk tea</title>
+
+  <!-- Keep the supplied request bubble; use the supplied bowl drawing within it. -->
+  <path fill="#30272b"
+    d="M4 1h16v1h2v2h1v13h-1v2h-2v1h-5v1h-1v1h-1v1h-2v-3H4v-1H2v-2H1V4h1V2h2z"/>
+  <path fill="#eadcbd"
+    d="M4 3h16v1h1v13h-1v1h-6v2h-1v1h-1v-3H4v-1H3V4h1z"/>
+  <path fill="#f7e9cd"
+    d="M5 3h14v1H5zM3 5h1v8H3z"/>
+
+  <g id="milk-tea-bowl" transform="translate(5 4)">
+    <path fill="#514044" d="M3 2h8v1h2v1h1v3h-1v2h-2v1H9v1H5v-1H3V9H1V7H0V4h1V3h2z"/>
+    <path fill="#ded3b7" d="M1 5h12v2h-1v2h-2v1H4V9H2V7H1z"/>
+    <path fill="#b8aa8e" d="M11 6h2v1h-1v2h-2v1H8V9h2V8h1z"/>
+    <path fill="#a3967f" d="M5 10h4v1H5z"/>
+    <path fill="#f0e3c5" d="M2 6h2v2H3V7H2zM4 8h3v1H4z"/>
+    <path fill="#365d59" d="M3 2h8v1h2v1h1v2h-2v1H2V6H0V4h1V3h2z"/>
+    <path fill="#52766b" d="M3 2h8v1H3zM1 4h2v1H1z"/>
+    <path fill="#d9c5a0" d="M3 3h8v1h2v1h-2v1H3V5H1V4h2z"/>
+    <path fill="#eeddb9" d="M3 3h6v1H3zM2 4h5v1H2z"/>
+    <path fill="#c3ab84" d="M10 4h2v1h-2zM7 5h4v1H7z"/>
+    <path fill="#365d59" d="M1 5h2v1h8V5h2v1h-1v1H2V6H1z"/>
+    <path fill="#6b8a7b" d="M3 6h5v1H3z"/>
+    <path fill="#52766b" d="M5 8h1v1H5zM8 8h1v1H8z"/>
+  </g>
+</svg>
